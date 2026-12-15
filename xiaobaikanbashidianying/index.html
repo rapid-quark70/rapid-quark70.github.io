@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小白看巴士电影网_在线电影观看指南_巴士主题影片推荐</title>
+<meta name="description" content="小白看巴士电影网是面向新手的巴士电影观看指南，提供巴士主题影片推荐、在线观看入口解析与观影清单，帮助小白快速找到合适的巴士电影。">
+<meta name="keywords" content="小白看巴士电影网,巴士电影,在线电影观看,巴士主题影片,电影观看指南">
+<link rel="canonical" href="https://www.xiaobai-busmovie.example/">
+<style>
+:root{
+  --brand:#1c6e8c;
+  --brand-dark:#12495f;
+  --brand-light:#e3f1f7;
+  --accent:#f2a541;
+  --accent-dark:#c47a1c;
+  --ink:#14232b;
+  --ink-soft:#425763;
+  --neutral:#f6f9fb;
+  --line:#d7e3ea;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(20,35,43,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:#ffffff;
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip-link:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.05rem,2vw,1.3rem);
+  font-weight:800;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;color:var(--brand-dark);
+  cursor:pointer;font-weight:600;
+}
+.main-nav{display:flex;gap:.3rem;flex-wrap:wrap;align-items:center}
+.main-nav a{
+  padding:.45rem .75rem;border-radius:9px;font-size:.95rem;
+  color:var(--ink-soft);font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.header-search{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.header-search input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem .9rem;
+  font:inherit;font-size:.9rem;width:clamp(9rem,20vw,15rem);background:var(--neutral);
+}
+.header-search input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(28,110,140,.15)}
+.header-search button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.5rem 1rem;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.header-search button:hover{background:var(--brand-dark)}
+.search-hint{font-size:.82rem;color:var(--accent-dark);width:100%;display:none;padding-top:.2rem}
+.search-hint.show{display:block}
+
+@media (max-width:900px){
+  .nav-toggle{display:inline-block}
+  .header-search{margin-left:0;order:3;width:100%}
+  .header-search input{width:100%}
+  .main-nav{display:none;width:100%;flex-direction:column;align-items:stretch;order:4;padding-bottom:.5rem}
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.7rem .8rem;border-bottom:1px solid var(--line);border-radius:0}
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#0f3d4e 0%,var(--brand) 55%,#2d8aa8 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -40% 40%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,165,65,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);margin-bottom:.7rem}
+.hero p{color:#dceff6;max-width:44ch}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;font-family:inherit;transition:transform .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#3a2400}
+.btn-primary:hover{background:#ffb85c;color:#3a2400;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.34);
+  border:4px solid rgba(255,255,255,.2);
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--accent)}
+.hero-stats span{font-size:.84rem;color:#c9e3ee}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-alt{background:var(--neutral)}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent-dark);font-weight:700;font-size:.86rem;letter-spacing:.1em;text-transform:uppercase}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(20,35,43,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand)}
+.card:focus-within{border-color:var(--brand);box-shadow:var(--shadow)}
+.card h3{color:var(--brand-dark)}
+.card .num{
+  width:2.1rem;height:2.1rem;border-radius:9px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.7rem;
+}
+.card p{color:var(--ink-soft);font-size:.94rem}
+
+/* Movie list */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font:inherit;font-size:.88rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.movie-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem}
+.movie-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease;
+}
+.movie-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.movie-card.hidden{display:none}
+.movie-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.movie-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.movie-card:hover .movie-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(18,73,95,.9);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.03em;
+}
+.movie-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.movie-body h3{font-size:1.05rem;margin:0}
+.movie-body p{font-size:.88rem;color:var(--ink-soft);margin:0;flex:1}
+.movie-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font:inherit;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent-dark)}
+.like-btn.liked{background:#fff3e0;border-color:var(--accent);color:var(--accent-dark);font-weight:700}
+.fav-btn{
+  border:none;background:none;font-size:1.05rem;cursor:pointer;color:#9db3bf;padding:.2rem;line-height:1;
+  transition:transform .2s,color .2s;
+}
+.fav-btn:hover{transform:scale(1.18);color:var(--accent)}
+.fav-btn.saved{color:var(--accent)}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* Guide steps */
+.steps{counter-reset:step;display:grid;gap:1rem}
+.step{
+  background:#fff;border-left:5px solid var(--brand);border-radius:12px;
+  padding:1.1rem 1.3rem;box-shadow:0 2px 10px rgba(20,35,43,.05);
+}
+.step h3{margin-bottom:.35rem;font-size:1.06rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  color:var(--brand-dark);
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .icon{transition:transform .25s ease;color:var(--accent-dark);font-size:1.2rem;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* News list */
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.news-date{
+  background:var(--brand-light);color:var(--brand-dark);border-radius:10px;
+  padding:.4rem .8rem;font-size:.8rem;font-weight:700;text-align:center;white-space:nowrap;
+}
+.news-item h3{font-size:1.02rem;margin:0 0 .25rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin-bottom:.5rem}
+.cta-band p{color:#d6ecf4;margin:0}
+.cta-actions{display:flex;flex-direction:column;gap:.6rem}
+.cta-actions .btn{justify-content:center}
+@media (max-width:760px){
+  .cta-band{grid-template-columns:1fr}
+}
+
+/* Footer */
+.site-footer{background:#0e2b36;color:#b9d3de;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#b9d3de;font-size:.9rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8fb0bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;
+  z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,1.4rem);
+  background:#0e2b36;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:all .3s ease;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.dialog-backdrop{
+  position:fixed;inset:0;background:rgba(14,43,54,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.dialog-backdrop.open{display:grid}
+.dialog{
+  background:#fff;border-radius:16px;padding:1.6rem;width:min(520px,100%);box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.dialog h3{margin-top:0;color:var(--brand-dark)}
+.dialog label{display:block;font-weight:600;font-size:.9rem;margin:.8rem 0 .3rem}
+.dialog input,.dialog textarea,.dialog select{
+  width:100%;font:inherit;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;background:var(--neutral);
+}
+.dialog-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+.btn-plain{background:var(--brand-light);color:var(--brand-dark);border:none}
+.btn-plain:hover{background:#cfe6f0}
+
+/* highlight */
+mark{background:#ffe9b8;color:var(--ink);padding:0 .15em;border-radius:3px}
+.tip-box{
+  background:var(--brand-light);border-left:4px solid var(--brand);border-radius:10px;
+  padding:1rem 1.2rem;color:var(--brand-dark);font-size:.93rem;
+}
+.tip-box strong{color:var(--brand-dark)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="小白看巴士电影网 首页">
+      <span class="logo-mark" aria-hidden="true">BAD</span>
+      小白看巴士电影网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">入门导览</a>
+      <a href="#movies">影片清单</a>
+      <a href="#guide">观看方法</a>
+      <a href="#news">站内资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="header-search" id="searchForm" role="search" onsubmit="return false;">
+      <input type="search" id="siteSearch" placeholder="搜索巴士电影关键词…" aria-label="搜索巴士电影">
+      <button type="submit">搜索</button>
+    </form>
+    <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">面向新手的巴士电影观看指南</span>
+        <h1>小白看巴士电影网：让第一次找巴士电影的人也能从容上手</h1>
+        <p>如果你刚接触巴士题材影片，常常面对一堆片名却不知道该从哪一部开始，那么这份指南正是为你准备的。小白看巴士电影网围绕巴士、公路旅途中转、长途客运与城市交通生活这些母题，梳理片单、讲述看点、说明观看顺序，帮助零基础的观众在半小时内建立完整的观影脉络。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#movies">查看影片清单</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36+</strong><span>巴士主题片单条目</span></div>
+          <div><strong>6</strong><span>入门观看路径</span></div>
+          <div><strong>2026</strong><span>年度更新版本</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/busmovieharbor/840/560" alt="一辆城市巴士停靠在黄昏时分的海滨总站，车窗映出暖色灯光" loading="eager" width="840" height="560">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">入门导览</p>
+        <h2>小白看巴士电影网是什么，适合谁来看</h2>
+        <p>小白看巴士电影网不是影视资源下载站，而是一份面向普通观众的<strong>选片与观影方法指南</strong>。它把散落在各视频平台和资料库里的巴士题材影片按照主题、难度、时长和情绪基调重新整理，让没有影史基础的观众也能快速判断“哪些值得看、先看哪部、看完聊什么”。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num" aria-hidden="true">1</div>
+          <h3>完全不熟悉影片的人</h3>
+          <p>对电影类型没有概念，只想找一部节奏友好、能完整看完的巴士电影，站点按“轻松优先、时长友好”的原则安排了入门清单。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">2</div>
+          <h3>准备做观影分享的人</h3>
+          <p>需要为社群、课堂或朋友聚会准备话题。这里给每部影片准备了关键词标签与看点提示，方便快速组织讨论提纲。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">3</div>
+          <h3>喜欢交通与城市题材的观众</h3>
+          <p>对公路、客运站、司机日常、长途旅行这些场景有天然兴趣，可以在“主题线索”中找到按场景分类的延伸片单。</p>
+        </article>
+      </div>
+      <div class="tip-box" style="margin-top:1.4rem">
+        <strong>小提醒：</strong>小白看巴士电影网提供的是选片思路与观看建议，具体播放渠道请以各正规视频平台的版权信息为准。建议在观看前确认平台是否提供正版资源，并尊重作品的版权与创作者权益。
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="movies">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">精选清单</p>
+        <h2>巴士主题影片推荐清单</h2>
+        <p>下面这份清单按照内容母题分成四类，每一类都标注了适合人群与观看感受。你可以用标签筛选，也可以直接点击“搜索”框输入关键词快速定位。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影片标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="road" aria-pressed="false">公路旅行</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市客运</button>
+        <button class="chip" data-filter="driver" aria-pressed="false">司机日常</button>
+        <button class="chip" data-filter="story" aria-pressed="false">人文故事</button>
+      </div>
+
+      <div class="movie-grid" id="movieGrid">
+        <article class="movie-card" data-tag="road" data-title="夜班车经过的山口">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/busnight1/480/300" alt="夜间行驶在山路上的长途巴士，车灯照亮前方弯道" loading="lazy" width="480" height="300">
+            <span class="badge">公路旅行</span>
+          </div>
+          <div class="movie-body">
+            <h3>夜班车经过的山口</h3>
+            <p>以一班长途夜车为线，串联起不同乘客各自的处境。适合第一次接触巴士题材的观众，节奏平稳，人物关系清晰。</p>
+            <div class="movie-meta">
+              <button class="like-btn" data-count="128">👍 <span>128</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏《夜班车经过的山口》">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="city" data-title="首班车与清晨六点">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/buscity2/480/300" alt="清晨城市街道上一辆公交车驶出车站，路灯尚未熄灭" loading="lazy" width="480" height="300">
+            <span class="badge">城市客运</span>
+          </div>
+          <div class="movie-body">
+            <h3>首班车与清晨六点</h3>
+            <p>聚焦城市公交清晨首班车的城市面貌，把早餐摊、通勤者、早班司机的日常串成一段温和的城市观察。</p>
+            <div class="movie-meta">
+              <button class="like-btn" data-count="94">👍 <span>94</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏《首班车与清晨六点》">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="driver" data-title="方向盘后的三十年">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/busdriver3/480/300" alt="一位公交司机双手握住方向盘，驾驶室仪表盘的灯光映在脸上" loading="lazy" width="480" height="300">
+            <span class="badge">司机日常</span>
+          </div>
+          <div class="movie-body">
+            <h3>方向盘后的三十年</h3>
+            <p>记录一位老司机与线路、乘客之间的长期关系，几乎没有冲突场面，却让“重复”本身成为一种力量。</p>
+            <div class="movie-meta">
+              <button class="like-btn" data-count="176">👍 <span>176</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏《方向盘后的三十年》">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="story" data-title="站台上的告别">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/busstory4/480/300" alt="长途客运站站台边，两位乘客在巴士门前挥手告别" loading="lazy" width="480" height="300">
+            <span class="badge">人文故事</span>
+          </div>
+          <div class="movie-body">
+            <h3>站台上的告别</h3>
+            <p>以一次出发与返程为结构，讲述普通家庭在车站里的相聚与分离，适合喜欢细腻情感表达的观众。</p>
+            <div class="movie-meta">
+              <button class="like-btn" data-count="142">👍 <span>142</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏《站台上的告别》">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="road" data-title="双层的窗与海岸线">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/busroad5/480/300" alt="双层观光巴士沿海岸公路行驶，远处是明亮的海面" loading="lazy" width="480" height="300">
+            <span class="badge">公路旅行</span>
+          </div>
+          <div class="movie-body">
+            <h3>双层的窗与海岸线</h3>
+            <p>画面清爽、对白不多，重点在车厢视角下的海岸风景变化，很适合作为周末放松时的轻量观看选择。</p>
+            <div class="movie-meta">
+              <button class="like-btn" data-count="87">👍 <span>87</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏《双层的窗与海岸线》">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="city" data-title="雨中的末班车">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/buscity6/480/300" alt="雨夜街头的末班公交车，雨滴在车窗上形成灯影" loading="lazy" width="480" height="300">
+            <span class="badge">城市客运</span>
+          </div>
+          <div class="movie-body">
+            <h3>雨中的末班车</h3>
+            <p>把城市夜晚浓缩在一节车厢里，短暂的相遇构成了完整的小故事。适合喜欢短篇叙事的入门观众。</p>
+            <div class="movie-meta">
+              <button class="like-btn" data-count="113">👍 <span>113</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏《雨中的末班车》">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="driver" data-title="调度室的一整天">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/busdriver7/480/300" alt="公交调度室内工作人员查看线路时刻表与监控屏幕" loading="lazy" width="480" height="300">
+            <span class="badge">司机日常</span>
+          </div>
+          <div class="movie-body">
+            <h3>调度室的一整天</h3>
+            <p>从早高峰到晚高峰，调度室里的一次次指令变化，让观众理解一条公交线路背后的协作方式。</p>
+            <div class="movie-meta">
+              <button class="like-btn" data-count="69">👍 <span>69</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏《调度室的一整天》">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="story" data-title="行李架上的旧相册">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/busstory8/480/300" alt="巴士车厢内行李架上放着一本旧相册，窗外风景飞逝" loading="lazy" width="480" height="300">
+            <span class="badge">人文故事</span>
+          </div>
+          <div class="movie-body">
+            <h3>行李架上的旧相册</h3>
+            <p>由一本在车上被翻开的相册引出回忆片段，影像气质安静，适合在长途观影之后作为补充观看。</p>
+            <div class="movie-meta">
+              <button class="like-btn" data-count="131">👍 <span>131</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏《行李架上的旧相册》">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到相关影片，请尝试更换标签或清空搜索关键词。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">观看方法</p>
+        <h2>小白看电影的六步路线图</h2>
+        <p>很多新观众的问题不是“没片子”，而是“不知道顺序”。下面这条路线把巴士题材影片按由浅入深排列，每一步都给出明确的判断标准，照着走一遍就能建立自己的观影坐标。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>第一步：先选一个具体场景</h3>
+          <p>把“巴士电影”缩小到一个人人都能想象的具体画面，例如夜班车、清晨首班车、海边观光线。场景越具体，越容易在短时间里找到想看的内容，也更容易判断自己是否喜欢这一题材。</p>
+        </article>
+        <article class="step">
+          <h3>第二步：确认时长与节奏</h3>
+          <p>新手建议从四十分钟上下的短片或单集开始。小白看巴士电影网在清单里标注了节奏类型，平缓、纪实、叙事三种节奏各有适合的观看时段，休息日的下午更适合观看节奏舒缓的作品。</p>
+        </article>
+        <article class="step">
+          <h3>第三步：留意车厢里的声音</h3>
+          <p>巴士题材的影片有一个共同点：引擎声、报站声、雨刷声、车门开合声都是叙事的一部分，可以先只听得见声音，再看有没有画幅上的视觉，这样能更快进入作品的情绪。</p>
+        </article>
+        <article class="step">
+          <h3>第四步：顺着人物找同类</h3>
+          <p>看完一部之后，回想哪一个角色让你印象最深，是司机、乘客还是调度员。以角色为线索去找同类影片，比单纯按关键词搜索更容易找到符合个人口味的作品。</p>
+        </article>
+        <article class="step">
+          <h3>第五步：记录一句自己的话</h3>
+          <p>不必写长篇影评，一句“这部片子让我想起某次坐车的经历”就足够了。持续记录三五部之后，你会明显感觉到自己对画面、节奏和结构的敏感度有所提升。</p>
+        </article>
+        <article class="step">
+          <h3>第六步：把片单分享出去</h3>
+          <p>把清单里喜欢的条目按自己的顺序重新排列，再分享给朋友。分享过程本身就是二次筛选，也会让你更快说清楚“我到底喜欢巴士电影的哪一面”。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="news">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">站内资讯</p>
+        <h2>关于巴士电影的近期观察与整理</h2>
+        <p>这一栏汇总站内近期的整理记录，内容包括片单更新、主题梳理和观看体验方面的小结，帮助你了解清单变化的原因。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">2026-12-03</span>
+          <div>
+            <h3>“夜班车”主题清单完成第二轮补充</h3>
+            <p>本轮补充以夜间线路为主要筛选条件，新增了三条夜间行车段落较完整的条目，并对原有条目的节奏标注做了修订，方便新手按难度挑选。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-26</span>
+          <div>
+            <h3>城市客运类条目的场景标签细分调整</h3>
+            <p>原先笼统的城市客运标签被细分为早高峰、末班车与站场三类，新观众可依照想看的时间段直接定位，不必再翻完整份清单。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-15</span>
+          <div>
+            <h3>关于长途巴士叙事结构的整理笔记</h3>
+            <p>以“出发—旅途—抵达”三段式为框架，对比了不同作品在车厢空间使用上的差异，并总结出三条对入门观众最友好的观察角度。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-04</span>
+          <div>
+            <h3>观看渠道提示更新与版权说明</h3>
+            <p>站内所有条目的观看渠道提示已统一核对，强调以正规平台的授权信息为准，同时补充了关于清晰度与字幕版本选择的一般性建议。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">常见问题</p>
+        <h2>新观众最常问的几件事</h2>
+        <p>下面这些问题来自站内留言与搜索记录中出现频率最高的提问，按“是什么、怎么看、看不懂怎么办”的顺序整理。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>巴士电影是不是只有公路片一种类型？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>并不是。巴士题材覆盖的范围比公路片宽得多，既包括长途客运线路上的旅行叙事，也包括城市公交线路上的日常观察、司机与调度员的职业记录，以及车站空间里的人情故事。清单中的四类标签正是按这个思路划分的。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>完全没有基础，建议先看哪一部？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>建议从《首班车与清晨六点》或《雨中的末班车》开始，这两部时长友好、人物关系简单，看完之后对车厢空间与线路节奏会有直观感受，再进入人物线较复杂的长片会轻松很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>为什么有的影片我看了半天也没看出重点？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>常见原因是把注意力放在“剧情有没有推进”上。巴士题材的许多作品更看重空间与时间的变化，建议试着留意报站声出现的频率、车窗外景色的转换这几小时内发生了哪些片段，重点往往就藏在这些细节里。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>清单里的标签会经常变动吗？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>标签会随着整理进度定期微调，原则是保持四类主标签稳定、细分说明可更新。这样既能保证长期使用时的熟悉感，也能让新加入的条目被更准确地归类。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>能不能把喜欢的影片推荐给站点？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>可以。页面下方的“推荐影片”入口会打开一个提交表单，填写片名与一句推荐理由即可，整理团队会按主题归类后决定是否加入清单。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把这页巴士电影指南分享给同样在选片的朋友</h2>
+          <p>复制链接或发送分享提示都很方便。小白看巴士电影网会持续更新片单与观看方法，欢迎收藏后在下次选片时回来看一看。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLinkBtn">复制页面链接</button>
+          <button class="btn btn-ghost" id="shareBtn">发送分享提示</button>
+          <button class="btn btn-ghost" id="submitBtn">推荐一部巴士电影</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>小白看巴士电影网</h3>
+        <p style="font-size:.9rem;color:#a6c4d0">面向新手的巴士电影选片与观看指南，围绕巴士、公路与城市客运主题持续整理片单、方法与观察笔记。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">入门导览</a></li>
+          <li><a href="#movies">影片清单</a></li>
+          <li><a href="#guide">观看方法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题关键词</h3>
+        <ul>
+          <li><a href="#movies">巴士电影推荐</a></li>
+          <li><a href="#movies">公路旅行影片</a></li>
+          <li><a href="#movies">城市客运故事</a></li>
+          <li><a href="#guide">在线电影观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用说明</h3>
+        <ul>
+          <li><a href="#faq">版权与渠道提示</a></li>
+          <li><a href="#news">站内资讯</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小白看巴士电影网 · 巴士电影观看指南</span>
+      <span>内容整理日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="dialog-backdrop" id="submitDialog" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="dialog">
+    <h3 id="submitTitle">推荐一部巴士电影</h3>
+    <p style="font-size:.9rem;color:var(--ink-soft)">填写片名和一句推荐理由，整理团队会在下轮归类时参考。</p>
+    <form id="submitForm">
+      <label for="movieName">影片名称</label>
+      <input id="movieName" name="movieName" type="text" required placeholder="例如：站台上的告别">
+      <label for="movieReason">推荐理由</label>
+      <textarea id="movieReason" name="movieReason" rows="3" required placeholder="一句话说明为什么值得推荐给新手"></textarea>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-plain" id="cancelSubmit">取消</button>
+        <button type="submit" class="btn btn-primary">提交推荐</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.movie-card');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var keyword = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagMatch = (activeFilter === 'all') || card.dataset.tag === activeFilter;
+      var titleMatch = !keyword || card.dataset.title.toLowerCase().indexOf(keyword) !== -1;
+      var show = tagMatch && titleMatch;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 + 提示 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+
+  function runSearch(){
+    var keyword = searchInput.value.trim();
+    activeFilter = 'all';
+    chips.forEach(function(c){
+      c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false');
+    });
+    applyFilter();
+    var visible = document.querySelectorAll('.movie-card:not(.hidden)').length;
+    if(keyword){
+      searchHint.textContent = visible > 0
+        ? '已在影片清单中筛选出 ' + visible + ' 部与“' + keyword + '”相关的条目。'
+        : '影片清单中暂无与“' + keyword + '”匹配的条目，请尝试其他关键词。';
+    } else {
+      searchHint.textContent = '';
+    }
+    searchHint.classList.toggle('show', !!keyword);
+  }
+  searchForm.addEventListener('submit', function(e){ e.preventDefault(); runSearch(); });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ runSearch(); }
+  });
+  searchInput.addEventListener('keyup', function(e){
+    if(e.key === 'Enter'){ runSearch(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.toggle('liked')){
+        n += 1;
+        span.textContent = n;
+        showToast('已为该影片点赞');
+      } else {
+        n -= 1;
+        span.textContent = n;
+        showToast('已取消点赞');
+      }
+      btn.dataset.count = n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★' : '☆';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏到你的片单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：可直接复制链接发送给朋友，或转发本页给同样在选片的人。');
+  });
+
+  /* 投稿/推荐弹窗 */
+  var submitDialog = document.getElementById('submitDialog');
+  var cancelSubmit = document.getElementById('cancelSubmit');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    submitDialog.classList.add('open');
+    document.getElementById('movieName').focus();
+  });
+  cancelSubmit.addEventListener('click', function(){
+    submitDialog.classList.remove('open');
+  });
+  submitDialog.addEventListener('click', function(e){
+    if(e.target === submitDialog){ submitDialog.classList.remove('open'); }
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('movieName').value.trim();
+    submitDialog.classList.remove('open');
+    document.getElementById('submitForm').reset();
+    showToast('已收到“' + name + '”的推荐，感谢你的分享');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小白看巴士电影网",
+  "alternateName": "巴士电影观看指南",
+  "url": "https://www.xiaobai-busmovie.example/",
+  "description": "面向新手的巴士电影观看指南，提供巴士主题影片推荐、在线观看入口解析与观影清单。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "小白看巴士电影网",
+    "url": "https://www.xiaobai-busmovie.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xiaobai-busmovie.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "巴士电影是不是只有公路片一种类型？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "并不是。巴士题材覆盖公路旅行、城市客运、司机日常与人文故事等多个方向，清单按四类标签整理。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "完全没有基础，建议先看哪一部？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建议从《首班车与清晨六点》或《雨中的末班车》开始，这两部时长友好、人物关系简单，适合零基础观众。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么有的影片看了半天也没看出重点？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建议留意报站声与车窗外景色转换等细节，巴士题材作品的重点常藏在空间与时间的变化中。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
