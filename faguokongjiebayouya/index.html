@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>法国空姐_法式礼仪培训与形象管理_航空服务文化</title>
+<meta name="description" content="法国空姐主题品牌官网，介绍法式航空服务礼仪、乘务形象管理、客舱文化故事与培训课程，呈现优雅专业的法国空姐职业世界。">
+<meta name="keywords" content="法国空姐,法式礼仪,空乘培训,客舱服务,形象管理">
+<meta name="theme-color" content="#1f3a6e">
+<link rel="canonical" href="https://www.example.com/faguokongjie">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "法国空姐",
+  "url": "https://www.example.com/faguokongjie",
+  "logo": "https://www.example.com/logo.png",
+  "description": "专注法式航空服务礼仪与乘务形象管理的品牌官网。",
+  "foundingDate": "2012",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "巴黎",
+    "addressCountry": "FR"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a6e;
+  --brand-2:#2f5fa8;
+  --accent:#c9a55c;
+  --accent-2:#e6d3a3;
+  --ink:#1d2433;
+  --muted:#5b6577;
+  --line:#dfe5ef;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,58,110,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.06em;
+  color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:inline-block}
+nav ul{list-style:none;display:flex;gap:1.3rem;margin:0;padding:0}
+nav a{color:var(--ink);font-weight:600;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+@media (max-width:900px){
+  .nav-toggle{display:inline-block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:.5rem 5vw 1rem}
+  nav ul li{border-bottom:1px solid var(--line)}
+  nav ul li:last-child{border-bottom:0}
+  nav a{display:block;padding:.85rem 0}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#16294d 0%,#1f3a6e 45%,#2f5fa8 100%);
+  color:#f3f6fc;
+  padding:5.5rem 0 4.5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:46vw;height:46vw;
+  background:radial-gradient(circle at 30% 30%,rgba(201,165,92,.28),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.2rem 0 1rem;letter-spacing:.02em}
+.hero p.lead{color:#d7e2f4;font-size:1.05rem;max-width:44ch}
+.eyebrow{
+  display:inline-block;padding:.28rem .85rem;border-radius:999px;
+  background:rgba(201,165,92,.18);color:var(--accent-2);
+  font-size:.8rem;letter-spacing:.16em;font-weight:700;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#b48f45);color:#20242c;box-shadow:0 10px 24px rgba(201,165,92,.3)}
+.btn-ghost{background:transparent;color:#eaf0fb;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--accent-2)}
+.hero-stats span{font-size:.78rem;color:#cfdcf0}
+@media (max-width:900px){
+  .hero{padding:3.4rem 0 3rem}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+}
+
+/* sections */
+section{padding:4rem 0}
+.section-head{max-width:70ch;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.35rem 0 .6rem;color:var(--brand)}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:linear-gradient(180deg,#eef2f9,#f7f9fc)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+@media (max-width:900px){.grid-3{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(31,58,110,.14);border-color:#c8d5ec}
+.card h3{margin:.2rem 0 .6rem;font-size:1.1rem;color:var(--brand)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.1em;color:var(--brand-2);background:#e8effb;border-radius:6px;padding:.16rem .55rem;margin-bottom:.6rem}
+.icon{width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#e8effb,#d6e2f6);color:var(--brand);font-weight:800;margin-bottom:.8rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+@media (max-width:900px){.about-grid{grid-template-columns:1fr}}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.7rem;color:var(--muted)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.5rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search{
+  flex:1 1 240px;min-width:200px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;
+}
+.search input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.86rem;font-weight:600;color:var(--muted);cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{color:var(--muted);font-size:.95rem;padding:1.2rem 0;display:none}
+
+.course-card{display:flex;flex-direction:column;gap:.5rem}
+.course-card .meta{font-size:.82rem;color:var(--muted)}
+.course-actions{display:flex;gap:.6rem;margin-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .85rem;
+  font-size:.82rem;font-weight:700;color:var(--brand);cursor:pointer;transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand-2);background:#f2f6fd}
+.mini-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn.liked[aria-pressed="true"]{background:#c0392b;border-color:#c0392b}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1.3rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.95rem;top:.45rem;width:.9rem;height:.9rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand)}
+.timeline span{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.timeline p{margin:.3rem 0 0;color:var(--muted);font-size:.95rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{font-size:1.3rem;line-height:1;color:var(--brand-2);transition:transform .2s ease}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-a p{margin:.2rem 0 1rem;color:var(--muted);font-size:.95rem}
+
+/* quote */
+.quote-band{
+  background:linear-gradient(120deg,#1f3a6e,#2f5fa8);
+  color:#eaf1fb;border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:auto 1fr;gap:1.6rem;align-items:center;
+}
+.quote-band img{width:5.2rem;height:5.2rem;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.5)}
+.quote-band blockquote{margin:0;font-size:1.05rem;line-height:1.8}
+.quote-band cite{display:block;margin-top:.7rem;font-style:normal;color:var(--accent-2);font-weight:700;font-size:.9rem}
+@media (max-width:600px){.quote-band{grid-template-columns:1fr;text-align:center;justify-items:center}}
+
+/* cta */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:2.6rem;
+  text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{color:var(--brand);margin-top:0}
+.cta p{color:var(--muted);max-width:56ch;margin:0 auto 1.5rem}
+.cta-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.9rem}
+
+/* footer */
+footer.site-footer{background:#16294d;color:#c9d7ee;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p,footer li{font-size:.9rem;color:#b7c7e2;line-height:1.85}
+footer ul{list-style:none;padding:0;margin:0}
+footer a{color:#d8e4f7}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#93a6c4;text-align:center}
+@media (max-width:768px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:#1d2433;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 10px 24px rgba(31,58,110,.35);z-index:80;
+}
+#toTop.show{display:block}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="法国空姐首页"><span class="dot" aria-hidden="true"></span>法国空姐</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#courses">礼仪课程</a></li>
+        <li><a href="#culture">客舱文化</a></li>
+        <li><a href="#image">形象管理</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">课程咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" id="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">FRENCH CABIN CREW</span>
+      <h1>法国空姐：把优雅写进每一次起飞</h1>
+      <p class="lead">从巴黎航线的迎宾礼到长航程中的细腻照护，法国空姐以克制的举止、稳定的情绪和得体的仪态，构成客舱里最令人安心的一道风景。我们围绕法式礼仪、乘务形象与客舱服务文化，提供系统化课程与内容分享。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#courses">查看课程</a>
+        <a class="btn btn-ghost" href="#about">了解品牌</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80" alt="法国空姐在客舱过道外迎宾的机舱场景" loading="lazy" width="900" height="675">
+      <div class="hero-stats">
+        <div><b>12</b><span>教学年</span></div>
+        <div><b>3600+</b><span>学员</span></div>
+        <div><b>4.9</b><span>满意度</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container about-grid">
+    <div>
+      <div class="section-head">
+        <span class="tag">品牌介绍</span>
+        <h2>一支以礼仪为核心的乘务培训品牌</h2>
+        <p>法国空姐品牌创立于巴黎，以法式生活美学为底色，研究高端航空服务礼仪的细节标准，并把抽象的气质训练拆解为可练习、可评估的日常动作。</p>
+      </div>
+      <p>我们相信，优雅并不是天生的姿态，而是由大量微小习惯累积出的职业素养：如何在三秒内完成一次目光交流，如何在颠簸时用平稳的语调安抚乘客，如何在狭窄的客舱过道里侧身让行而不失从容。法国空姐的课程围绕这些真实场景展开，帮助学员建立稳定的职业形象与情绪管理能力。</p>
+      <ul class="checklist">
+        <li>法式迎宾与送别礼仪的动作分解训练</li>
+        <li>客舱语言表达、语速控制与多语种切换技巧</li>
+        <li>职业妆容、盘发与制服着装的场景化规范</li>
+        <li>突发事件中的情绪稳定与沟通分寸</li>
+      </ul>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1517637382994-f02da38c6728?auto=format&fit=crop&w=900&q=80" alt="法国空姐接受礼仪训练的教室场景，学员练习站姿与手势" loading="lazy" width="900" height="620">
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="courses">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">礼仪课程</span>
+      <h2>围绕法国空姐职业路径设计的课程矩阵</h2>
+      <p>课程按入门、进阶与专项三个层级设置，可按方向与关键词筛选，帮助你快速找到适合自己的学习内容。</p>
+    </div>
+
+    <div class="toolbar">
+      <label class="search">
+        <span class="sr-only">搜索课程</span>
+        <input type="search" id="courseSearch" placeholder="搜索课程名称或关键词，如礼仪、妆容、客舱…" aria-label="搜索课程">
+      </label>
+      <div class="chips" role="group" aria-label="课程方向筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="礼仪" aria-pressed="false">礼仪</button>
+        <button class="chip" data-filter="形象" aria-pressed="false">形象</button>
+        <button class="chip" data-filter="服务" aria-pressed="false">服务</button>
+        <button class="chip" data-filter="应急" aria-pressed="false">应急</button>
+      </div>
+    </div>
+
+    <div class="grid-3" id="courseList">
+      <article class="card course-card" data-cat="礼仪" data-title="法式迎宾礼仪基础">
+        <span class="tag">礼仪</span>
+        <h3>法式迎宾礼仪基础</h3>
+        <p>从站位、目光、微笑到问候语顺序，建立法国空姐式的第一印象体系，共 12 课时。</p>
+        <div class="meta">入门 · 线下小班 · 含录像复盘</div>
+        <div class="course-actions">
+          <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-num">128</span></button>
+          <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card course-card" data-cat="形象" data-title="乘务职业妆容与盘发">
+        <span class="tag">形象</span>
+        <h3>乘务职业妆容与盘发</h3>
+        <p>结合机舱灯光环境，讲解持妆时长、盘发稳固度与制服配饰的搭配逻辑，共 8 课时。</p>
+        <div class="meta">入门 · 线下实操 · 提供工具清单</div>
+        <div class="course-actions">
+          <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-num">96</span></button>
+          <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card course-card" data-cat="服务" data-title="客舱沟通与多语种服务">
+        <span class="tag">服务</span>
+        <h3>客舱沟通与多语种服务</h3>
+        <p>训练法语、英语与中文之间的自然切换，掌握餐饮服务中的询问、推荐与致歉表达，共 10 课时。</p>
+        <div class="meta">进阶 · 线上直播 · 含场景对话包</div>
+        <div class="course-actions">
+          <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-num">154</span></button>
+          <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card course-card" data-cat="应急" data-title="客舱突发事件情绪管理">
+        <span class="tag">应急</span>
+        <h3>客舱突发事件情绪管理</h3>
+        <p>以颠簸、延误与乘客冲突为情境，训练呼吸节奏、语调控制与团队协作指令，共 9 课时。</p>
+        <div class="meta">进阶 · 情景演练 · 含督导点评</div>
+        <div class="course-actions">
+          <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-num">112</span></button>
+          <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card course-card" data-cat="礼仪" data-title="法式餐桌与餐饮礼仪">
+        <span class="tag">礼仪</span>
+        <h3>法式餐桌与餐饮礼仪</h3>
+        <p>理解餐序、餐具摆放与酒水服务的文化背景，让客舱餐饮服务更具说服力，共 7 课时。</p>
+        <div class="meta">专项 · 线下体验 · 含品鉴环节</div>
+        <div class="course-actions">
+          <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-num">87</span></button>
+          <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card course-card" data-cat="形象" data-title="体态与步态气质训练">
+        <span class="tag">形象</span>
+        <h3>体态与步态气质训练</h3>
+        <p>针对久站与长航程工作的身体管理方案，改善含胸与疲劳步态，共 6 课时。</p>
+        <div class="meta">专项 · 小班训练 · 含居家练习表</div>
+        <div class="course-actions">
+          <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-num">73</span></button>
+          <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+
+    <p class="empty" id="courseEmpty">没有找到匹配的课程，换个关键词试试。</p>
+  </div>
+</section>
+
+<section id="culture">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">客舱文化</span>
+      <h2>法国空姐的工作日常与文化观察</h2>
+      <p>从航前准备到落地交接，一支航班的乘务组要在十几个小时里完成数百次细小互动。以下内容记录这些细节背后的服务哲学。</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="icon" aria-hidden="true">01</div>
+        <h3>航前准备：安静的十五分钟</h3>
+        <p>航前简报不只是信息核对，更是一次角色确认。法国空姐通常会在登机前留出十五分钟整理制服、确认发髻与妆容，并用几分钟调整呼吸。这个仪式感让乘务员在迎接第一位乘客之前，已经进入稳定、专注的状态。</p>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">02</div>
+        <h3>迎宾三秒：目光与语调的配合</h3>
+        <p>客舱门口的那几秒决定了乘客对整趟旅程的期待。法国空姐强调目光先到、微笑后至，问候语的音量控制在不打扰邻近乘客的程度。动作幅度小而清晰，既能表达欢迎，也不会打乱通道秩序。</p>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">03</div>
+        <h3>长航程照护：把关切放在细节里</h3>
+        <p>灯光调暗后，乘务组的动作会更轻。为熟睡的乘客小幅掖好毯角，为频繁看表的旅客提前告知剩余时间，这些不被打扰的照护方式，构成法国空姐服务中的温度来源。</p>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">04</div>
+        <h3>落地送别：一句恰到好处的道别</h3>
+        <p>送别语不是固定台词。乘务员会依乘客的状态调整措辞：对带着孩子的家庭多说一句关照，对赶时间的商务客简洁致意。法国空姐的训练鼓励个性化表达，但要求语调始终温和、清晰。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="timeline">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">成长路径</span>
+      <h2>从新人乘务员到客舱主管的阶段地图</h2>
+      <p>法国空姐品牌把职业成长划分为四个阶段，每个阶段都有清晰的礼仪与能力目标，便于学员规划长期发展。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span>阶段一 · 基础入职</span>
+        <h3>建立规范意识</h3>
+        <p>熟悉客舱设备位置、安全演示流程与迎宾标准动作，完成首次跟班飞行并接受录像复盘。</p>
+      </li>
+      <li>
+        <span>阶段二 · 独立执飞</span>
+        <h3>形成个人服务节奏</h3>
+        <p>在人流密集的时段保持动作稳定，能够独立完成餐饮服务流程，并处理常见的乘客询问。</p>
+      </li>
+      <li>
+        <span>阶段三 · 专项提升</span>
+        <h3>深化沟通与文化表达</h3>
+        <p>参与多语种服务训练与法式餐饮礼仪专项，提升在商务舱与头等舱场景中的服务分寸。</p>
+      </li>
+      <li>
+        <span>阶段四 · 团队管理</span>
+        <h3>带领乘务组协同作业</h3>
+        <p>学习航前简报的组织方式、组员分工与情绪支持技巧，逐步承担客舱主管的职责。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="image">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80" alt="身着制服的空乘人员整理衣领与发髻的职业形象照" loading="lazy" width="900" height="620">
+      </div>
+      <div>
+        <div class="section-head">
+          <span class="tag">形象管理</span>
+          <h2>法国空姐的制服美学与仪态标准</h2>
+          <p>制服是职业形象的第一语言。深蓝与香槟金的克制配色，配合简洁的剪裁，能在机舱灯光下保持清晰的轮廓与稳定的视觉印象。</p>
+        </div>
+        <p>形象管理课程从三个层面展开：一是着装层面，包括制服熨烫、领口平整与配饰克制；二是妆容层面，强调持妆与补妆节奏，避免在长航程后出现明显脱妆；三是仪态层面，集中训练站姿、坐姿、蹲身取物与过道侧身让行等高频动作。</p>
+        <ul class="checklist">
+          <li>制服穿着规范与航程中的自检清单</li>
+          <li>机舱灯光下的妆容配色与补妆时机</li>
+          <li>发髻固定技巧与长时间佩戴舒适方案</li>
+          <li>步态、转体与引导手势的幅度控制</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">常见问题</span>
+      <h2>关于法国空姐课程的解答</h2>
+      <p>以下问题来自学员咨询的高频内容，点击即可展开查看。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">没有任何乘务经验，可以报名吗？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>可以。入门课程面向零基础学员设计，从站姿、微笑与基础问候语开始，不要求具备航空从业背景。课程会提供学习清单与练习节奏建议，便于循序渐进地建立职业形象。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">课程是线上还是线下？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>礼仪与体态类课程以线下小班为主，便于即时纠正动作；语言沟通与理论模块提供线上直播与回放，方便异地学员灵活安排时间。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">法语基础较弱会影响学习吗？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>不会。客舱服务用语集中在有限的高频场景，课程会提供中法英对照场景卡，重点训练发音清晰度与语调礼貌度，而非复杂的语法体系。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">完成课程后有推荐或认证吗？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>完成全部必修模块并通过情景演练考核的学员，可获得法国空姐礼仪课程结业证书；表现优秀的学员可进入合作航司的面试推荐名单，具体名额以当期公告为准。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">形象管理课程需要自备什么？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>建议自备常用底妆工具与发夹、发网等基础用品。课程会提供工具清单，并在第一节课进行物品核对，避免重复购置。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="voice">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">学员声音</span>
+      <h2>她们眼中的法国空姐训练</h2>
+      <p>真实的反馈帮助我们不断调整课程节奏，也让更多对乘务职业感兴趣的人看到清晰的成长路径。</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <p>“以前我觉得优雅是学不来的，上了迎宾礼仪课后才发现，原来每一个动作都可以拆开练习。现在站在客舱门口，心里更有底了。”</p>
+        <div class="meta" style="margin-top:.9rem;font-size:.85rem;color:var(--muted);font-weight:700;">林女士 · 初级乘务学员</div>
+      </div>
+      <div class="card">
+        <p>“体态训练对我帮助最大。长时间站立工作后，老师教的小幅放松动作很实用，下班后肩膀不再像以前那样僵硬。”</p>
+        <div class="meta" style="margin-top:.9rem;font-size:.85rem;color:var(--muted);font-weight:700;">周女士 · 航线乘务员</div>
+      </div>
+      <div class="card">
+        <p>“多语种服务课的场景卡我随身带着，遇到外国旅客时不再紧张，也能把法式服务里的那份从容表达出来。”</p>
+        <div class="meta" style="margin-top:.9rem;font-size:.85rem;color:var(--muted);font-weight:700;">陈女士 · 客舱服务专员</div>
+      </div>
+    </div>
+
+    <div class="quote-band" style="margin-top:2.4rem;">
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80" alt="法国空姐礼仪课程主讲导师的职业肖像" loading="lazy" width="300" height="300">
+      <div>
+        <blockquote>“法国空姐的优雅，从来不是距离感，而是恰到好处的分寸。我们希望学员带走的，不只是动作规范，更是在高压环境中依然温和、稳定的能力。”</blockquote>
+        <cite>—— 课程主讲导师 · 克莱尔</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="cta">
+      <h2>开启你的法国空姐职业形象之旅</h2>
+      <p>留下联系方式，课程顾问会在一个工作日内与你沟通学习规划，并发送当期课程表与试听安排。</p>
+      <div class="cta-actions">
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" style="color:var(--brand);border-color:var(--line)" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>法国空姐</h3>
+        <p>专注法式航空服务礼仪与乘务形象管理的培训品牌，以克制的表达、稳定的仪态与细致的照护，帮助学员建立可持续的职业形象。课程覆盖礼仪、形象、服务与应急四个方向，适合零基础学员与在职乘务人员。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#courses">礼仪课程</a></li>
+          <li><a href="#culture">客舱文化</a></li>
+          <li><a href="#image">形象管理</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系信息</h3>
+        <ul>
+          <li>地址：巴黎 · 里昂街区教学中心</li>
+          <li>邮箱：hello@faguokongjie.com</li>
+          <li>时间：周一至周六 09:30–18:30</li>
+          <li>课程咨询：请通过页面按钮留下需求</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 法国空姐 · 法式礼仪与乘务形象管理品牌 · 保留所有权利</div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 课程筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#courseList .course-card');
+  var search=document.getElementById('courseSearch');
+  var empty=document.getElementById('courseEmpty');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var cat=c.getAttribute('data-cat');
+      var title=(c.getAttribute('data-title')+' '+c.textContent).toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okKw=(!kw||title.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      activeFilter=ch.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  // 点赞 / 收藏
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn');
+    if(btn){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      var numEl=btn.querySelector('.like-num');
+      var n=parseInt(numEl.textContent,10);
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.classList.toggle('liked',!on);
+      numEl.textContent=on?n-1:n+1;
+      btn.innerHTML=(on?'♡ 点赞 ':'♥ 已赞 ')+'<span class="like-num">'+(on?n-1:n+1)+'</span>';
+      return;
+    }
+    var fav=e.target.closest('.fav-btn');
+    if(fav){
+      var on2=fav.getAttribute('aria-pressed')==='true';
+      fav.setAttribute('aria-pressed',on2?'false':'true');
+      fav.textContent=on2?'☆ 收藏':'★ 已收藏';
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var panel=q.nextElementSibling;
+      var open=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',open?'false':'true');
+      panel.style.maxHeight=open?'0':panel.scrollHeight+'px';
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'法国空姐 · 法式礼仪与形象管理',url:window.location.href})
+        .then(function(){showToast('已打开分享面板');},function(){showToast('已取消分享');});
+    }else{
+      showToast('请复制本页链接，分享给朋友即可');
+    }
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
